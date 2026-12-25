@@ -37,3 +37,6 @@ connections but cannot currently complete an end-to-end connection to 2b2t.
 Only make the forwarded port public if you understand that anyone who can reach
 it can use this relay to connect to 2b2t through your Codespace. Follow
 GitHub's Codespaces terms and 2b2t's rules.
+
+已被棄用。
+停止維護
