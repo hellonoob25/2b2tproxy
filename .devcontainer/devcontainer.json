@@ -1,0 +1,11 @@
+{
+  "name": "2b2tproxy",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bookworm",
+  "forwardPorts": [25565],
+  "portsAttributes": {
+    "25565": {
+      "label": "2b2t TCP proxy",
+      "onAutoForward": "notify"
+    }
+  }
+}
